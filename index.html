@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sahulat - Ghar ki har service</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="container nav">
+      <div a href="index.html" class="logo">
+        <img src="image/logo.jpeg" alt="Sahulat Logo">
+        <span>Sahulat</span>
+      </div>
+      <nav class="links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="providers.html">Providers</a>
+        <a href="my-booking.html">My Bookings</a>
+      </nav>
+      <div class="nav-btns">
+        <a href="login.html" class="btn-outline">Login</a>
+        <a href="providers.html" class="btn-green">Book Now</a>
+      </div>
+      <label for="menu-toggle" class="hamburger">☰</label>
+    </div>
+    <input type="checkbox" id="menu-toggle">
+    <div class="mobile-menu">
+      <a href="index.html">Home</a>
+      <a href="services.html">Services</a>
+      <a href="providers.html">Providers</a>
+      <a href="my-booking.html">My Bookings</a>
+      <a href="login.html">Login</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge">✅ Verified Providers in Pakistan</span>
+        <h1>Ghar ki har service,<br><span>ab ek click par.</span></h1>
+        <p>Plumber, Electrician, AC Technician, Doctor aur Tutor - sab verified aur apke area me.</p>
+        <form class="search-box" action="providers.html" method="get">
+          <input type="text" placeholder="Kya chahiye? e.g. Plumber..." required>
+          <select name="area">
+            <option value="Gulshan-e-Iqbal">Gulshan-e-Iqbal</option>
+            <option value="Clifton">Clifton</option>
+            <option value="North Nazimabad">North Nazimabad</option>
+            <option value="DHA">DHA</option>
+            <option value="PECHS">PECHS</option>
+          </select>
+          <button class="btn-green" type="submit">Search</button>
+        </form>
+        <p class="popular">Popular: <b>Plumber</b> • <b>AC Service</b> • <b>Doctor at Home</b></p>
+      </div>
+      <div class="hero-img">
+        <img src="image/pic1.jpeg" alt="Home Service">
+        <div class="float-card">⭐ 4.8 Rating<br><small>2,500+ Happy Customers</small></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="container">
+    <h2 class="section-title">Hamari Services</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">🏠</div>
+        <h3>Home Services</h3>
+        <p>Plumber, Electrician, AC, Carpenter</p>
+        <a href="services.html">Explore →</a>
+      </div>
+      <div class="card">
+        <div class="icon">🩺</div>
+        <h3>Health</h3>
+        <p>Doctor at Home, Lab Tests, Pharmacy</p>
+        <a href="services.html">Explore →</a>
+      </div>
+      <div class="card">
+        <div class="icon">💡</div>
+        <h3>Bills & Top-ups</h3>
+        <p>KElectric, SSGC, Mobile Recharge</p>
+        <a href="services.html">Explore →</a>
+      </div>
+      <div class="card">
+        <div class="icon">📚</div>
+        <h3>Education</h3>
+        <p>Home Tutor, Quran Teacher, Test Prep</p>
+        <a href="services.html">Explore →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW IT WORKS -->
+  <section class="container">
+    <h2 class="section-title">Kaise Kaam Karta Hai?</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="icon">🔍</div>
+        <h3>Search Karo</h3>
+        <p>Apni service aur area select karo</p>
+      </div>
+      <div class="card">
+        <div class="icon">👨‍🔧</div>
+        <h3>Provider Chuno</h3>
+        <p>Rating aur price dekh ke chuno</p>
+      </div>
+      <div class="card">
+        <div class="icon">📅</div>
+        <h3>Book Karo</h3>
+        <p>Date aur time select karo</p>
+      </div>
+      <div class="card">
+        <div class="icon">✅</div>
+        <h3>Service Lo</h3>
+        <p>Provider ghar aayega, kaam ho jayega</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY US -->
+  <section class="why">
+    <div class="container why-grid">
+      <div>
+        <h3>✅ Verified</h3>
+        <p>Har provider CNIC aur skill verified hai.</p>
+      </div>
+      <div>
+        <h3>💰 Fair Price</h3>
+        <p>Pehle price pata, baad me koi extra charges nahi.</p>
+      </div>
+      <div>
+        <h3>⚡ Fast Booking</h3>
+        <p>2 minute me booking, same-day service.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST -->
+  <section class="container trust">
+    <h2>10,000+ Bookings • 4.8 Rating • 24/7 Support</h2>
+    <p>Karachi • Lahore • Islamabad • Rawalpindi • Hyderabad</p>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+  <p>© 2026 Sahulat - Made in Pakistan 🇵🇰 | <a href="privacy.html">Privacy</a> • <a href="terms.html">Terms</a> • <a href="help.html">Help</a></p>
+</footer>
+
+</body>
+
+</html>
